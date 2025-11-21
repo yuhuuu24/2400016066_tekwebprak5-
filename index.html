@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Landing - Apollo (cloned)</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- fallback minimal (styling still via Tailwind) -->
+  <style>
+    :root{ --blue: #2563eb; --muted: #eef2ff; }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+  <!-- HEADER -->
+  <header class="bg-white border-b">
+    <div class="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center">
+       <img src="logo-header.svg"
+
+      <!-- desktop nav -->
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a class="hover:text-sky-600" href="#">Home</a>
+        <a class="hover:text-sky-600" href="#">Features</a>
+        <button class="border px-3 py-1 rounded text-sm">Sign In</button>
+        <button class="bg-sky-600 text-white px-3 py-1 rounded text-sm">Sign up</button>
+      </nav>
+
+      <!-- hamburger mobile -->
+      <div class="md:hidden">
+        <button id="hambtn" aria-label="menu" class="p-2">
+          <svg id="hambIcon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile menu (hidden by default) -->
+    <div id="mobileMenu" class="md:hidden hidden border-t">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="#" class="py-2">Home</a>
+        <a href="#" class="py-2">Features</a>
+        <div class="flex gap-2 mt-2">
+          <button class="flex-1 border px-3 py-2 rounded">Sign In</button>
+          <button class="flex-1 bg-sky-600 text-white px-3 py-2 rounded">Sign up</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="mx-auto max-w-6xl px-6 py-12 md:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-sky-700 leading-tight">
+            LEARN, BUILD, &amp; SHOWCASE<br/>ALL IN ONE PLATFORM
+          </h1>
+
+          <p class="mt-6 text-gray-600 max-w-xl">
+            APOLLO is the Advanced Programming and Online Learning Laboratory that combines LMS, Project Management, and Portfolio in a seamless ecosystem.
+          </p>
+
+          <div class="mt-8 flex gap-4">
+            <a class="inline-block bg-sky-600 text-white px-5 py-2 rounded shadow" href="#">Get Started for Free</a>
+            <a class="inline-block border px-5 py-2 rounded text-sky-600" href="#">Explore Features</a>
+          </div>
+        </div>
+
+        <!-- hero artwork: Frame 342.png -->
+        <div class="flex justify-center md:justify-end">
+          <img src="ilustation.svg" />
+        </div>
+      </div>
+    </section>
+      
+    
+
+    <!-- FEATURES -->
+    <section class="bg-indigo-50">
+      <div class="mx-auto max-w-6xl px-6 py-16">
+        <h2 class="text-center text-2xl md:text-3xl font-bold">What You'll Get With Apollo</h2>
+        <p class="text-center text-gray-500 mt-3">A powerful ecosystem designed to help you learn faster, build smarter, and showcase better.</p>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg">
+            <div class="flex justify-center">
+              <!-- feature icon: use Frame 467.png (cropped icons are in that export) -->
+              <img src="LMS icon.svg" alt="icon 1" class="h-12 w-12"/>
+            </div>
+            <h3 class="text-center font-semibold mt-4">Learning Management System</h3>
+            <p class="text-sm text-gray-500 mt-2">Interactive lessons, quizzes, and coding challenges to help you learn faster.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg">
+            <div class="flex justify-center">
+              <img src="PM icon.svg" alt="icon 2" class="h-12 w-12"/>
+            </div>
+            <h3 class="text-center font-semibold mt-4">Project Management</h3>
+            <p class="text-sm text-gray-500 mt-2">Collaborate with teammates and manage tasks easily.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="bg-white p-6 rounded-xl shadow hover:shadow-lg">
+            <div class="flex justify-center">
+              <img src="Port icon.svg" alt="icon 3" class="h-12 w-12"/>
+            </div>
+            <h3 class="text-center font-semibold mt-4">Portfolio Management</h3>
+            <p class="text-sm text-gray-500 mt-2">Showcase your best projects professionally.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="mx-auto max-w-6xl px-6 py-12">
+      <div class="bg-sky-100 rounded-2xl p-10 text-center">
+        <div class="flex flex-col items-center gap-4">
+          <!-- rocket icon / CTA artwork: use Frame 495 (1).png -->
+          <img src="RoketCTA.svg" alt="rocket" class="h-12 w-12"/>
+          <h3 class="text-xl font-bold">Ready to Launch Your Journey?</h3>
+          <p class="text-gray-600 max-w-2xl">Join Apollo today and experience the all-in-one ecosystem to learn programming, build real projects, and showcase your portfolio.</p>
+          <a class="mt-4 inline-block bg-sky-600 text-white px-6 py-2 rounded" href="#">Get Started Free</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<!-- FOOTER -->
+<footer class="bg-black text-gray-300 px-6 py-12 mt-20">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+    <!-- Logo + deskripsi -->
+    <div>
+      <img src="logo-footer.svg" class="h-10 mb-4" alt="Apollo Logo">
+      <p class="text-sm leading-relaxed">
+        Advanced Programming and Online Learning Laboratory
+      </p>
+
+      <div class="mt-4 space-y-2 text-sm">
+        <div class="flex items-center gap-2">
+          <img src="Frame 375.png" class="h-4" />
+          <span>+62 1234 5678 9101</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <img src="Frame 376.png" class="h-4" />
+          <span>apollo@apollo.com</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <img src="Frame 377.png" class="h-4" />
+          <span>Kampus 4 Universitas Ahmad Dahlan</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="font-semibold text-white mb-3">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li>Home</li>
+        <li>Features</li>
+        <li>How it works</li>
+      </ul>
+    </div>
+
+    <!-- Resources -->
+    <div>
+      <h4 class="font-semibold text-white mb-3">Resources</h4>
+      <ul class="space-y-2 text-sm">
+        <li>Support</li>
+        <li>Privacy policy</li>
+        <li>Terms of use</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+<div class="bg-black text-center text-gray-500 text-sm py-4 border-t border-gray-700">
+  ©2025 APOLLO — All rights reserved
+</div>
+
+
+  <!-- JS for hamburger -->
+  <script>
+    const hambtn = document.getElementById('hambtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('hambIcon');
+
+    hambtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      if (!mobileMenu.classList.contains('hidden')) {
+        icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+      } else {
+        icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/>';
+      }
+    });
+  </script>
+</body>
+</html>
